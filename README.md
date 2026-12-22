@@ -15,13 +15,6 @@ An Excel dashboard built from a coffee shop's raw order data. Pick a date range,
 Three sheets: **orders** (1,000 rows, Jan 2019 to Aug 2022), **customers**, and **products**.
 The orders sheet started out with just IDs, so most of the work was pulling the rest of the info in.
 
-## How it was built
-
-1. **Filled in the orders sheet.** `XLOOKUP` pulls each customer's name, email, country, and loyalty card status. `INDEX` + `MATCH` pulls the coffee type, roast, size, and price for each product.
-2. **Cleaned it up.** `IF` formulas turn short codes like `Ara` and `M` into `Arabica` and `Medium`. Missing emails show as blank instead of `0`. The range became an Excel table so new rows get picked up.
-3. **Summarized it.** Three pivot tables: sales by month and coffee type, sales by country, and top 5 customers.
-4. **Built the dashboard.** Pivot charts, plus a timeline and three slicers that control all three pivot tables.
-
 ## What the data says
 
 - **$45,134** in total sales
