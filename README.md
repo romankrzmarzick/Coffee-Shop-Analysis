@@ -1,6 +1,6 @@
 # Coffee Sales Dashboard
 
-An Excel dashboard built from a coffee shop's raw order data. Pick a date range, roast type, bag size, or loyalty card status and every chart updates at once.
+An Excel dashboard built from a coffee shop's raw order data. 
 
 ![Coffee sales dashboard](images/dashboard.png)
 
